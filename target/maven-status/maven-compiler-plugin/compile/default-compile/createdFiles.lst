@@ -1,1 +1,3 @@
+com\ecommerce\entity\User$Role.class
 main\java\com\ecommerce\EcommerceApplication.class
+com\ecommerce\entity\User.class
